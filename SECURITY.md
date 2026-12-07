@@ -17,11 +17,16 @@ The supported versions and release cadence are in the [Kairos security policy](h
 
 ## Security Response Team
 
-The Security Response Team is a [function team](/GOVERNANCE.md#function-teams). Its members are assigned, onboarded and removed as described there.
+The Security Response Team is a [function team](/GOVERNANCE.md#function-teams). Its members are assigned, onboarded and removed as described there. For now the team is the Administrators.
+
+Mauro Morales is in charge of the team: he makes sure that every report is acknowledged and has an owner. The person in charge does not have to be the one who fixes the problem or makes the decisions.
 
 | Name | GitHub ID | Affiliation |
 |---|---|---|
-| <!-- TODO(maintainers): name the members of the Security Response Team. --> _To be named by the maintainers_ | | |
+| Ettore Di Giacinto | [@mudler](https://github.com/mudler) | Spectro Cloud |
+| Dimitris Karakasilis | [@jimmykarily](https://github.com/jimmykarily) | Spectro Cloud |
+| Itxaka Serrano Garcia | [@itxaka](https://github.com/itxaka) | Spectro Cloud |
+| Mauro Morales | [@mauromorales](https://github.com/mauromorales) | Spectro Cloud |
 
 The team:
 
@@ -33,7 +38,7 @@ The team:
 
 ## How a Report Is Handled
 
-1. **Acknowledge.** A team member replies to the reporter within 3 working days, and takes ownership of the report.
+1. **Acknowledge.** A team member replies to the reporter within 3 working days. The person in charge makes sure that this happens and that the report has an owner.
 2. **Triage.** The owner confirms the problem, finds the affected subprojects and versions, and rates the severity with [CVSS](https://www.first.org/cvss/). A report that is not a vulnerability is closed with an explanation to the reporter.
 3. **Fix.** The owner works with the maintainers of the affected subproject on a fix in a private fork of the advisory, so that the fix is not public before the release.
 4. **Release and disclose.** The fix ships in a release. The team then publishes the GitHub security advisory, with a CVE where one applies, and credits the reporter unless they ask not to be named. The target is to disclose within 90 days of the report, or earlier if the problem is already public or being exploited.

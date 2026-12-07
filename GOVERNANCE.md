@@ -208,7 +208,7 @@ A function team is a small group of maintainers, or other trusted contributors, 
 | Team | Responsibility | Members |
 |---|---|---|
 | Administrators | GitHub organization settings, access grants and removals, project accounts | The maintainers marked Administrator in [MAINTAINERS.md](/MAINTAINERS.md). They are added by `/vote-maintainer`, as in [Votes](#votes) |
-| Security Response Team | Receive, triage and fix vulnerability reports, and publish advisories. See [SECURITY.md](/SECURITY.md) | <!-- TODO(maintainers): name the members of the Security Response Team. --> _To be named by the maintainers._ |
+| Security Response Team | Receive, triage and fix vulnerability reports, and publish advisories. See [SECURITY.md](/SECURITY.md) | The Administrators, until other members are named. Mauro Morales is in charge |
 | Code of Conduct contacts | Receive and handle Code of Conduct reports sent to conduct@kairos.io or to an Administrator on Matrix | <!-- TODO(maintainers): name the Code of Conduct contacts. --> The Administrators, until other contacts are named |
 
 How a team member is assigned, onboarded and removed:
