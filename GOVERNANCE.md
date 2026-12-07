@@ -3,7 +3,18 @@
 
 This document highlights the roles and responsibilities for the Kairos community members. It also outlines the requirements for anyone who is looking to take on leadership roles in the Kairos project. This document is loosely based on the [Kyverno Governance](https://main.kyverno.io/community/#project-governance).
 
-**Note:** Please make sure to read the CNCF [Code of Conduct](/CODE_OF_CONDUCT.md).
+Kairos adopts the [CNCF Code of Conduct](/CODE_OF_CONDUCT.md). It applies to every Kairos space listed under [Communication Channels](#communication-channels).
+
+### Vendor Neutrality
+
+Kairos is a vendor-neutral project of the Cloud Native Computing Foundation (CNCF). No company, including the companies that employ its maintainers, owns or directs the project.
+
+- **Direction is set in public.** The [roadmap](https://github.com/orgs/kairos-io/projects/2), design discussions and decisions happen in public GitHub issues, pull requests, discussions and community meetings, so that anyone can take part and see why a decision was made.
+- **Maintainers act for the project.** A maintainer votes and reviews in the interest of the project and its users, not of their employer. A maintainer with a conflict of interest on a decision says so, and may abstain.
+- **Roles belong to people.** A role is held by a person, not by the company they work for. A role does not move to a colleague when a person changes jobs, and a company cannot appoint a maintainer.
+- **Contributions are judged on their merit.** The same review rules apply to every contributor, whoever employs them.
+- **No company gets a privileged position.** Commercial products and support built on Kairos are welcome. They do not give a company special rights over the roadmap, the name, the release process or the project infrastructure.
+- **More than one organization.** The project works to have maintainers from more than one organization. [CONTRIBUTING_ORGANIZATIONS.md](/CONTRIBUTING_ORGANIZATIONS.md) lists the organizations that provide maintainers today.
 
 ### Project Roles
 
@@ -137,3 +148,161 @@ A Maintainer or Approver who steps back, or who is off-boarded under the rule ab
 - **Path back.** An emeritus Maintainer returns to active status through the same nomination and vote as a new Maintainer, informed by their prior history with the project.
 
 Kairos already has emeritus examples: Jacob Payne and Oz Tiram, both listed under [Previous maintainers](https://github.com/kairos-io/community/blob/main/MAINTAINERS.md#previous-maintainers) in MAINTAINERS.md. The current Maintainer list also shows a cross-company addition: William Rizzo, from Mirantis, joining a team otherwise from Spectro Cloud.
+
+### Maintainer Affiliations
+
+Each maintainer's affiliation is listed in [MAINTAINERS.md](/MAINTAINERS.md), and in [CONTRIBUTING_ORGANIZATIONS.md](/CONTRIBUTING_ORGANIZATIONS.md) for the organization.
+
+- **Update within 30 days.** A maintainer whose employer changes, or who becomes independent, opens a pull request that updates their affiliation within 30 days of the change.
+- **The role stays with the person.** A change of employer does not end a maintainer role. If the maintainer can no longer give the project time, they step back to emeritus status as described in [Emeritus Status](#emeritus-status).
+- **Yearly check.** Once a year, and before any CNCF maturity application, an Administrator asks every maintainer to confirm their affiliation, and fixes any entry that is out of date. A correction is recorded in the pull request that makes it.
+
+### Decision Making
+
+Kairos makes decisions in public, by consensus where possible and by a vote of the maintainers where needed. A decision that involves a security report, a Code of Conduct report or another person's private information is made in a private channel, and the outcome is made public when it is safe to do so.
+
+#### Lazy consensus
+
+Most decisions are made by lazy consensus. A proposal is made in a public issue, pull request or discussion. If no maintainer objects within a reasonable time, the proposal is accepted.
+
+- **Code and documentation.** A pull request is accepted when a maintainer of the affected subproject approves it and its required checks pass. The author does not approve their own pull request.
+- **Design.** A change that affects users, interfaces or more than one subproject starts as a GitHub issue or discussion, so that others can give their view before the work starts.
+- **Disagreement.** If maintainers cannot agree, any maintainer can call a vote.
+
+#### Votes
+
+A vote is required for these decisions:
+
+| Decision | Votes needed |
+|---|---|
+| Add a Maintainer or Administrator, or move a Maintainer to emeritus status against their wish | Two thirds of the maintainers who vote |
+| Add or remove a member of a function team (see [Function Teams](#function-teams)) | A majority of the maintainers who vote |
+| Change this governance, the project goals or the project scope | Two thirds of the maintainers who vote |
+| Request something from the CNCF that speaks for the whole project, such as a move to a new maturity level, a change to project assets, or funding | A majority of the maintainers who vote |
+| Add or archive a subproject (see [Subprojects](#subprojects)) | A majority of the maintainers who vote |
+| A disagreement that lazy consensus did not resolve | A majority of the maintainers who vote |
+
+Rules for every vote:
+
+- **Where.** A vote happens in a public issue or pull request on [kairos-io/community](https://github.com/kairos-io/community). A vote about a person (for example, a removal) or about a security matter happens on the private maintainers mailing list, and only the outcome is published.
+- **How long.** A vote stays open for at least 7 days, or until every maintainer has voted.
+- **Quorum.** A vote is valid only if more than half of the active maintainers vote.
+- **One vote per maintainer.** Each maintainer has one vote. An Administrator who is also a maintainer has one vote, not two.
+- **Record.** The person who called the vote posts the result in the same issue or pull request, with the count.
+
+#### Changes to this governance
+
+A change to this document, to [MAINTAINERS.md](/MAINTAINERS.md) or to [CONTRIBUTING_ORGANIZATIONS.md](/CONTRIBUTING_ORGANIZATIONS.md) is made by a pull request to [kairos-io/community](https://github.com/kairos-io/community). A change that only corrects facts (for example, an affiliation update or a broken link) needs one maintainer approval. A change to the rules themselves needs the vote in the table above. The pull request history of this repository is the record of how the governance has changed.
+
+#### Requests to the CNCF
+
+A request to the CNCF on behalf of the project, such as an application for a new maturity level, is prepared in public on [kairos-io/community](https://github.com/kairos-io/community), voted on as described above, and filed by a maintainer.
+
+### Function Teams
+
+A function team is a small group of maintainers, or other trusted contributors, who own one responsibility for the whole project. Kairos has these function teams:
+
+| Team | Responsibility | Members |
+|---|---|---|
+| Administrators | GitHub organization settings, access grants and removals, project accounts | The maintainers marked Administrator in [MAINTAINERS.md](/MAINTAINERS.md) |
+| Security Response Team | Receive, triage and fix vulnerability reports, and publish advisories. See [SECURITY.md](/SECURITY.md) | <!-- TODO(maintainers): name the members of the Security Response Team. --> _To be named by the maintainers._ |
+| Code of Conduct contacts | Receive and handle Code of Conduct reports sent to conduct@kairos.io | <!-- TODO(maintainers): name the Code of Conduct contacts. --> _To be named by the maintainers._ |
+
+How a team member is assigned, onboarded and removed:
+
+1. **Nomination.** A maintainer nominates a person in an issue on [kairos-io/community](https://github.com/kairos-io/community). A nomination for the Security Response Team or the Code of Conduct contacts can be made on the private maintainers mailing list, because it can involve private reports.
+2. **Vote.** The maintainers vote as described in [Votes](#votes).
+3. **Onboarding.** An Administrator gives the new member the access the team needs (for example, the private security advisories or the team mailing alias). An existing team member walks them through open cases and the team's process.
+4. **Record.** The team list in this section is updated by pull request.
+5. **Removal.** A team member leaves the team when they ask to, when they are inactive for 3 months, or by a vote of the maintainers. An Administrator removes the access the same week, and the team list is updated by pull request.
+
+Each team keeps at least two members, so that one absence does not stop the team's work. Where possible, the members come from more than one organization.
+
+### Subprojects
+
+A subproject is a repository in the [kairos-io](https://github.com/kairos-io) GitHub organization. The Kairos maintainers lead every subproject. A subproject follows this governance, the [Code of Conduct](/CODE_OF_CONDUCT.md) and the [contribution guide](/CONTRIBUTING.md), and its issues are tracked on [kairos-io/kairos](https://github.com/kairos-io/kairos/issues).
+
+**Core**
+
+| Subproject | Purpose |
+|---|---|
+| [kairos](https://github.com/kairos-io/kairos) | The OS: the shared SDK, the agent (install, upgrade and reset), immucore, kairos-init, AuroraBoot, the installer, the k3s and k0s providers, kcrypt and the tests. Also the issue tracker for the whole organization |
+| [hadron](https://github.com/kairos-io/hadron) | Hadron, the minimal base OS built from source with vanilla components |
+| [hadron-layers](https://github.com/kairos-io/hadron-layers) | Extra software for Hadron, built from source and published as OCI images |
+| [hadron-firmware](https://github.com/kairos-io/hadron-firmware) | Firmware releases for Hadron |
+| [kairos-docs](https://github.com/kairos-io/kairos-docs) | The documentation published at [kairos.io](https://kairos.io) |
+
+**Kubernetes and fleet management**
+
+| Subproject | Purpose |
+|---|---|
+| [kairos-operator](https://github.com/kairos-io/kairos-operator) | Kubernetes operator for day-2 operations, upgrades and artifact builds on Kairos nodes |
+| [provider-kubernetes](https://github.com/kairos-io/provider-kubernetes) | Kubernetes (kubeadm) provider for Kairos |
+| [cluster-api-provider-kairos](https://github.com/kairos-io/cluster-api-provider-kairos) | Cluster API provider for Kairos |
+| [cluster-api-provider-kairos-fleet](https://github.com/kairos-io/cluster-api-provider-kairos-fleet) | Cluster API infrastructure provider backed by Kairos Fleet (AuroraBoot) |
+| [entangle](https://github.com/kairos-io/entangle) | Connects Kubernetes services across remote clusters, also behind NAT |
+| [entangle-proxy](https://github.com/kairos-io/entangle-proxy) | Controls decentralized clusters remotely |
+| [go-nodepair](https://github.com/kairos-io/go-nodepair) | Go library for remote node pairing |
+
+**Boot, security and packaging**
+
+| Subproject | Purpose |
+|---|---|
+| [go-ukify](https://github.com/kairos-io/go-ukify) | Go implementation of ukify, to build Unified Kernel Images |
+| [tpm-helpers](https://github.com/kairos-io/tpm-helpers) | Go helpers for the TPM |
+| [efi-key-enroller](https://github.com/kairos-io/efi-key-enroller) | UEFI application that enrolls Secure Boot keys |
+| [netboot](https://github.com/kairos-io/netboot) | Packages and utilities for network booting |
+| [ipxe-dhcp](https://github.com/kairos-io/ipxe-dhcp) | Generic iPXE ISO that boots from DHCP |
+| [packages](https://github.com/kairos-io/packages) | Cross-distribution packages published as OCI images |
+| [packages.kairos.io](https://github.com/kairos-io/packages.kairos.io) | Website to browse the packages |
+
+**Tools, distributions and community**
+
+| Subproject | Purpose |
+|---|---|
+| [kairos-lab](https://github.com/kairos-io/kairos-lab) | CLI for a first local Kairos experience |
+| [homebrew-kairos](https://github.com/kairos-io/homebrew-kairos) | Homebrew tap for the Kairos CLI tools |
+| [sengu](https://github.com/kairos-io/sengu) | Immutable distribution based on Kairos and Hadron, also for desktops and workstations |
+| [github-runner](https://github.com/kairos-io/github-runner) | Image to run GitHub Actions runners locally |
+| [skills](https://github.com/kairos-io/skills) | Tested procedures for contributors and coding agents |
+| [security](https://github.com/kairos-io/security) | Dashboard of the security state of the Kairos repositories |
+| [community](https://github.com/kairos-io/community) | This governance, the community files and the artwork |
+| [devrel](https://github.com/kairos-io/devrel) | Developer relations, events and content planning |
+| [design](https://github.com/kairos-io/design) | Design system for the Kairos websites and tools |
+| [workshop-kubernetes-intro](https://github.com/kairos-io/workshop-kubernetes-intro) | Workshop: an immutable, image-based Kubernetes cluster with Kairos |
+| [kairos-codex-pet](https://github.com/kairos-io/kairos-codex-pet) | The Kairos armadillo mascot as a Codex pet |
+
+Archived repositories, and repositories that only hold organization settings or project metadata (`.github`, `.project`), are not subprojects. Neither is `actions`, which holds only a stub.
+
+<!-- TODO(maintainers): confirm the subproject list, and decide whether to add a maturity status (for example stable, beta or experimental) to each subproject. -->
+
+**Adding a subproject.** A maintainer proposes the new repository in an issue on [kairos-io/community](https://github.com/kairos-io/community), with its purpose and who will maintain it. The maintainers vote as described in [Votes](#votes). After the vote, an Administrator creates the repository, and the subproject is added to this list by pull request. A repository given to Kairos by another person or organization must use a license the CNCF accepts, and its contributors must have signed off their commits under the DCO.
+
+**Archiving a subproject.** A subproject that is no longer maintained, or whose code moved into another subproject, is archived after a vote. Its README says where the work went, and it is removed from this list by pull request.
+
+### Communication Channels
+
+**Public channels**
+
+| Channel | Purpose |
+|---|---|
+| [GitHub issues on kairos-io/kairos](https://github.com/kairos-io/kairos/issues) | Bug reports and feature requests for every subproject |
+| [GitHub Discussions](https://github.com/kairos-io/kairos/discussions) | Questions, ideas and design discussions |
+| [#kairos on the CNCF Slack](https://cloud-native.slack.com/archives/C0707M8UEU8) ([join](https://slack.cncf.io/)) | Chat with users and maintainers |
+| [#kairos-io on Matrix](https://matrix.to/#/#kairos-io:matrix.org) | Chat with users and maintainers |
+| [#kairos on Libera.Chat IRC](https://web.libera.chat/#kairos) | Chat with users and maintainers |
+| [Community meetings calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/kairos?view=week) | Planning meetings, office hours and other community meetings, open to everyone |
+| [kairos.io blog](https://kairos.io/blog/) | Release notes, announcements and articles |
+
+**Non-public channels**
+
+These channels are private because they carry security reports, Code of Conduct reports or other people's private information. A decision made in one of them is published when it is safe to do so.
+
+| Channel | Purpose | Who reads it |
+|---|---|---|
+| [GitHub private security advisories](https://github.com/kairos-io/kairos/security/advisories/new) | Vulnerability reports and the coordinated fix | Security Response Team |
+| members@kairos.io | Vulnerability reports from reporters without a GitHub account, and other private contact with the maintainers | Maintainers |
+| conduct@kairos.io | Code of Conduct reports | Code of Conduct contacts |
+| cncf-kairos-maintainers@lists.cncf.io | Private maintainer discussion, private votes, and contact with the CNCF | Maintainers |
+
+<!-- TODO(maintainers): add any other non-public channel (for example a private chat channel for maintainers) with its purpose. -->
