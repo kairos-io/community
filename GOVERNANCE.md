@@ -171,7 +171,7 @@ Most decisions are made by lazy consensus. A proposal is made in a public issue,
 
 #### Votes
 
-Maintainers vote with [GitVote](https://github.com/cncf/gitvote), the CNCF voting bot. Its configuration is [.gitvote.yml on kairos-io/kairos](https://github.com/kairos-io/kairos/blob/master/.gitvote.yml). A maintainer starts a vote with a command in a comment on an issue or pull request in kairos-io/kairos, and the members of the `maintainers` team vote by reacting to the bot's comment.
+Maintainers vote with [GitVote](https://github.com/cncf/gitvote), the CNCF voting bot. Its configuration is [.gitvote.yml on kairos-io/kairos](https://github.com/kairos-io/kairos/blob/master/.gitvote.yml). A maintainer starts a vote with a command in a comment on an issue or pull request in kairos-io/kairos, and the members of the `maintainers` team vote by reacting to the bot's comment. GitVote is set up only on kairos-io/kairos. When the proposal is an issue or pull request on another repository, such as a governance change on kairos-io/community, the maintainer opens a companion issue on kairos-io/kairos that links the proposal, and the vote runs there.
 
 | Decision | Command | Votes needed |
 |---|---|---|
@@ -188,6 +188,7 @@ Rules for every vote:
 
 - **How long.** A vote stays open for 4 weeks, and closes as soon as it passes.
 - **Quorum.** The threshold counts all members of the `maintainers` team, not only those who vote. A vote that does not reach the threshold in 4 weeks fails.
+- **A vote about a person.** With a threshold of every maintainer, a vote to remove a person against their wish cannot pass, because that person also counts. <!-- TODO(maintainers): add a GitVote profile for removals that does not need the vote of the person concerned. -->
 - **One vote per person.** Each maintainer has one vote. An Administrator who is also a maintainer has one vote, not two.
 - **Private matters.** A vote about a person (for example, a removal) or about a security matter is held on the private maintainers mailing list, with the same threshold, and only the outcome is published.
 - **Record.** GitVote posts the result on the issue or pull request. For a private vote, the person who called it posts the outcome on kairos-io/community.
