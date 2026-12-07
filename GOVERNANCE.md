@@ -20,7 +20,7 @@ Kairos is a vendor-neutral project of the Cloud Native Computing Foundation (CNC
 
 **Contributors**:
 
-These are active contributors who have made multiple contributions to the project; by authoring PRs, commenting on issues and pull requests, or participating in community discussions on Slack or the mailing list.
+These are active contributors who have made multiple contributions to the project; by authoring PRs, commenting on issues and pull requests, or participating in community discussions on Slack, Matrix or GitHub Discussions.
 
 **Approver**:
 
@@ -49,7 +49,7 @@ Contributors are project members who are continuously active in the community. T
 - Create pull requests for code changes
 - Respond to reviews from maintainers on pull requests
 - Attend community and project meetups
-- Register for mailing lists
+- Join the community channels listed under [Communication Channels](#communication-channels)
 - Always tries to find ways to help
 - Actively contributing to 1 or more subprojects
 
@@ -165,30 +165,32 @@ Kairos makes decisions in public, by consensus where possible and by a vote of t
 
 Most decisions are made by lazy consensus. A proposal is made in a public issue, pull request or discussion. If no maintainer objects within a reasonable time, the proposal is accepted.
 
-- **Code and documentation.** A pull request is accepted when a maintainer of the affected subproject approves it and its required checks pass. The author does not approve their own pull request.
+- **Code and documentation.** A pull request is accepted when a maintainer or approver of the affected subproject approves it and its required checks pass. The author does not approve their own pull request.
 - **Design.** A change that affects users, interfaces or more than one subproject starts as a GitHub issue or discussion, so that others can give their view before the work starts.
 - **Disagreement.** If maintainers cannot agree, any maintainer can call a vote.
 
 #### Votes
 
-A vote is required for these decisions:
+Maintainers vote with [GitVote](https://github.com/cncf/gitvote), the CNCF voting bot. Its configuration is [.gitvote.yml on kairos-io/kairos](https://github.com/kairos-io/kairos/blob/master/.gitvote.yml). A maintainer starts a vote with a command in a comment on an issue or pull request in kairos-io/kairos, and the members of the `maintainers` team vote by reacting to the bot's comment.
 
-| Decision | Votes needed |
-|---|---|
-| Add a Maintainer or Administrator, or move a Maintainer to emeritus status against their wish | Two thirds of the maintainers who vote |
-| Add or remove a member of a function team (see [Function Teams](#function-teams)) | A majority of the maintainers who vote |
-| Change this governance, the project goals or the project scope | Two thirds of the maintainers who vote |
-| Request something from the CNCF that speaks for the whole project, such as a move to a new maturity level, a change to project assets, or funding | A majority of the maintainers who vote |
-| Add or archive a subproject (see [Subprojects](#subprojects)) | A majority of the maintainers who vote |
-| A disagreement that lazy consensus did not resolve | A majority of the maintainers who vote |
+| Decision | Command | Votes needed |
+|---|---|---|
+| Add a Maintainer or Administrator | `/vote-maintainer` | Every maintainer (100 percent) |
+| Accept a new Contributor | `/vote-contributor` | A third of the maintainers and administrators (two people today) |
+| Move a Maintainer to emeritus status for a reason other than the 3-month rule in [Off-boarding Guidance](#off-boarding-guidance) | `/vote` | Every maintainer |
+| Add or remove a member of the Security Response Team or the Code of Conduct contacts (see [Function Teams](#function-teams)) | `/vote` | Every maintainer |
+| Change this governance, the project goals or the project scope | `/vote` | Every maintainer |
+| Request something from the CNCF that speaks for the whole project, such as a move to a new maturity level, a change to project assets, or funding | `/vote` | Every maintainer |
+| Add or archive a subproject (see [Subprojects](#subprojects)) | `/vote` | Every maintainer |
+| A disagreement that lazy consensus did not resolve | `/vote` | Every maintainer |
 
 Rules for every vote:
 
-- **Where.** A vote happens in a public issue or pull request on [kairos-io/community](https://github.com/kairos-io/community). A vote about a person (for example, a removal) or about a security matter happens on the private maintainers mailing list, and only the outcome is published.
-- **How long.** A vote stays open for at least 7 days, or until every maintainer has voted.
-- **Quorum.** A vote is valid only if more than half of the active maintainers vote.
-- **One vote per maintainer.** Each maintainer has one vote. An Administrator who is also a maintainer has one vote, not two.
-- **Record.** The person who called the vote posts the result in the same issue or pull request, with the count.
+- **How long.** A vote stays open for 4 weeks, and closes as soon as it passes.
+- **Quorum.** The threshold counts all members of the `maintainers` team, not only those who vote. A vote that does not reach the threshold in 4 weeks fails.
+- **One vote per person.** Each maintainer has one vote. An Administrator who is also a maintainer has one vote, not two.
+- **Private matters.** A vote about a person (for example, a removal) or about a security matter is held on the private maintainers mailing list, with the same threshold, and only the outcome is published.
+- **Record.** GitVote posts the result on the issue or pull request. For a private vote, the person who called it posts the outcome on kairos-io/community.
 
 #### Changes to this governance
 
@@ -204,14 +206,14 @@ A function team is a small group of maintainers, or other trusted contributors, 
 
 | Team | Responsibility | Members |
 |---|---|---|
-| Administrators | GitHub organization settings, access grants and removals, project accounts | The maintainers marked Administrator in [MAINTAINERS.md](/MAINTAINERS.md) |
+| Administrators | GitHub organization settings, access grants and removals, project accounts | The maintainers marked Administrator in [MAINTAINERS.md](/MAINTAINERS.md). They are added by `/vote-maintainer`, as in [Votes](#votes) |
 | Security Response Team | Receive, triage and fix vulnerability reports, and publish advisories. See [SECURITY.md](/SECURITY.md) | <!-- TODO(maintainers): name the members of the Security Response Team. --> _To be named by the maintainers._ |
-| Code of Conduct contacts | Receive and handle Code of Conduct reports sent to conduct@kairos.io | <!-- TODO(maintainers): name the Code of Conduct contacts. --> _To be named by the maintainers._ |
+| Code of Conduct contacts | Receive and handle Code of Conduct reports sent to conduct@kairos.io or to an Administrator on Matrix | <!-- TODO(maintainers): name the Code of Conduct contacts. --> The Administrators, until other contacts are named |
 
 How a team member is assigned, onboarded and removed:
 
 1. **Nomination.** A maintainer nominates a person in an issue on [kairos-io/community](https://github.com/kairos-io/community). A nomination for the Security Response Team or the Code of Conduct contacts can be made on the private maintainers mailing list, because it can involve private reports.
-2. **Vote.** The maintainers vote as described in [Votes](#votes).
+2. **Vote.** The maintainers vote as described in [Votes](#votes). Administrators are added as the Votes table says, and the steps below apply to the other teams.
 3. **Onboarding.** An Administrator gives the new member the access the team needs (for example, the private security advisories or the team mailing alias). An existing team member walks them through open cases and the team's process.
 4. **Record.** The team list in this section is updated by pull request.
 5. **Removal.** A team member leaves the team when they ask to, when they are inactive for 3 months, or by a vote of the maintainers. An Administrator removes the access the same week, and the team list is updated by pull request.
@@ -226,7 +228,7 @@ A subproject is a repository in the [kairos-io](https://github.com/kairos-io) Gi
 
 | Subproject | Purpose |
 |---|---|
-| [kairos](https://github.com/kairos-io/kairos) | The OS: the shared SDK, the agent (install, upgrade and reset), immucore, kairos-init, AuroraBoot, the installer, the k3s and k0s providers, kcrypt and the tests. Also the issue tracker for the whole organization |
+| [kairos](https://github.com/kairos-io/kairos) | The OS: the shared SDK, the agent (install, upgrade and reset), immucore, kairos-init, AuroraBoot, the installer, the p2p provider, kcrypt and kcrypt-challenger, and the tests. Also the issue tracker for the whole organization |
 | [hadron](https://github.com/kairos-io/hadron) | Hadron, the minimal base OS built from source with vanilla components |
 | [hadron-layers](https://github.com/kairos-io/hadron-layers) | Extra software for Hadron, built from source and published as OCI images |
 | [hadron-firmware](https://github.com/kairos-io/hadron-firmware) | Firmware releases for Hadron |
@@ -272,7 +274,7 @@ A subproject is a repository in the [kairos-io](https://github.com/kairos-io) Gi
 | [workshop-kubernetes-intro](https://github.com/kairos-io/workshop-kubernetes-intro) | Workshop: an immutable, image-based Kubernetes cluster with Kairos |
 | [kairos-codex-pet](https://github.com/kairos-io/kairos-codex-pet) | The Kairos armadillo mascot as a Codex pet |
 
-Archived repositories, and repositories that only hold organization settings or project metadata (`.github`, `.project`), are not subprojects. Neither is `actions`, which holds only a stub.
+Archived repositories, and repositories that only hold organization settings or project metadata (`.github`, `.project`), are not subprojects. Neither is `actions`, which holds only a stub, nor are forks of upstream projects (`linuxkit`, `osutil`).
 
 <!-- TODO(maintainers): confirm the subproject list, and decide whether to add a maturity status (for example stable, beta or experimental) to each subproject. -->
 
@@ -292,6 +294,7 @@ Archived repositories, and repositories that only hold organization settings or 
 | [#kairos-io on Matrix](https://matrix.to/#/#kairos-io:matrix.org) | Chat with users and maintainers |
 | [#kairos on Libera.Chat IRC](https://web.libera.chat/#kairos) | Chat with users and maintainers |
 | [Community meetings calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/kairos?view=week) | Planning meetings, office hours and other community meetings, open to everyone |
+| [Project Office Hours calendar](https://calendar.google.com/calendar/embed?src=c_6d65f26502a5a67c9570bb4c16b622e38d609430bce6ce7fc1d8064f2df09c11%40group.calendar.google.com&ctz=Europe%2FRome) | Google Calendar for the office hours, linked from the kairos-io/kairos README |
 | [kairos.io blog](https://kairos.io/blog/) | Release notes, announcements and articles |
 
 **Non-public channels**
@@ -303,6 +306,7 @@ These channels are private because they carry security reports, Code of Conduct 
 | [GitHub private security advisories](https://github.com/kairos-io/kairos/security/advisories/new) | Vulnerability reports and the coordinated fix | Security Response Team |
 | members@kairos.io | Vulnerability reports from reporters without a GitHub account, and other private contact with the maintainers | Maintainers |
 | conduct@kairos.io | Code of Conduct reports | Code of Conduct contacts |
-| cncf-kairos-maintainers@lists.cncf.io | Private maintainer discussion, private votes, and contact with the CNCF | Maintainers |
+| Direct messages to an Administrator on Matrix | Code of Conduct reports, as the [Code of Conduct](/CODE_OF_CONDUCT.md) allows | The Administrator who receives it |
+| cncf-kairos-maintainers@lists.cncf.io | Anyone can write to it, and only the maintainers read it. Private maintainer discussion, private votes, and contact with the CNCF | Maintainers |
 
 <!-- TODO(maintainers): add any other non-public channel (for example a private chat channel for maintainers) with its purpose. -->

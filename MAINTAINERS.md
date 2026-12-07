@@ -10,7 +10,7 @@ Every maintainer can be reached through their GitHub handle, and all maintainers
 | Dimitris Karakasilis | [@jimmykarily](https://github.com/jimmykarily) | [@Spectro Cloud](https://github.com/spectrocloud) | Administrator, Maintainer | <!-- TODO(jimmykarily) --> _To be filled in_ |
 | Itxaka Serrano Garcia | [@itxaka](https://github.com/itxaka) | [@Spectro Cloud](https://github.com/spectrocloud) | Administrator, Maintainer | <!-- TODO(itxaka) --> _To be filled in_ |
 | Mauro Morales | [@mauromorales](https://github.com/mauromorales) | [@Spectro Cloud](https://github.com/spectrocloud) | Administrator, Maintainer | <!-- TODO(mauromorales) --> _To be filled in_ |
-| Rishi Anand | [@rishi-anand](https://github.com/rishi-anand) | [@Spectro Cloud](https://github.com/spectrocloud) | Maintainer | <!-- TODO(maintainers): confirm active or emeritus status under the Off-boarding Guidance before this is merged. --> _To be filled in_ |
+| Rishi Anand | [@rishi-anand](https://github.com/rishi-anand) | [@Spectro Cloud](https://github.com/spectrocloud) | Maintainer | <!-- TODO(rishi-anand) --> _To be filled in_ |
 | William Rizzo | [@wrkode](https://github.com/wrkode) | [@Mirantis](https://github.com/Mirantis) | Maintainer | <!-- TODO(wrkode) --> _To be filled in_ |
 
 Affiliations must stay current: a maintainer updates their row within 30 days of a change of employer. See [Maintainer Affiliations](/GOVERNANCE.md#maintainer-affiliations).
