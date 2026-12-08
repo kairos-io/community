@@ -20,7 +20,7 @@ Kairos is a vendor-neutral project of the Cloud Native Computing Foundation (CNC
 
 **Contributors**:
 
-These are active contributors who have made multiple contributions to the project; by authoring PRs, commenting on issues and pull requests, or participating in community discussions on Slack, Matrix or GitHub Discussions.
+These are active contributors who have made multiple contributions to the project; by authoring PRs, commenting on issues and pull requests, or participating in community discussions on Slack or GitHub Discussions.
 
 **Approver**:
 
@@ -94,7 +94,7 @@ Approvers are contributors who provide active review and feedback on the issues 
 - Helps others achieve their goals with open-source and community contributions
 - Understands the workflow of the Issues and Pull Requests
 - Makes consistent contributions to the Kairos project
-- Consistently initiates and participates in [Kairos discussions](https://matrix.to/#/#kairos-io:matrix.org)
+- Consistently initiates and participates in [Kairos discussions](https://github.com/kairos-io/kairos/discussions)
 - Has knowledge and interest that aligns with the overall project goals, specifications, and design principles of the Kairos project
 - Makes contributions that are considered notable
 - Demonstrates ability to help troubleshoot and resolve user issues
@@ -209,7 +209,7 @@ A function team is a small group of maintainers, or other trusted contributors, 
 |---|---|---|
 | Administrators | GitHub organization settings, access grants and removals, project accounts | The maintainers marked Administrator in [MAINTAINERS.md](/MAINTAINERS.md). They are added by `/vote-maintainer`, as in [Votes](#votes) |
 | Security Response Team | Receive, triage and fix vulnerability reports, and publish advisories. See [SECURITY.md](/SECURITY.md) | The Administrators, until other members are named. Mauro Morales is in charge |
-| Code of Conduct contacts | Receive and handle Code of Conduct reports sent to conduct@kairos.io or to an Administrator on Matrix | <!-- TODO(maintainers): name the Code of Conduct contacts. --> The Administrators, until other contacts are named |
+| Code of Conduct contacts | Receive and handle Code of Conduct reports sent to members@kairos.io or to an Administrator on the CNCF Slack | <!-- TODO(maintainers): name the Code of Conduct contacts. --> The Administrators, until other contacts are named |
 
 How a team member is assigned, onboarded and removed:
 
@@ -292,8 +292,6 @@ Archived repositories, and repositories that only hold organization settings or 
 | [GitHub issues on kairos-io/kairos](https://github.com/kairos-io/kairos/issues) | Bug reports and feature requests for every subproject |
 | [GitHub Discussions](https://github.com/kairos-io/kairos/discussions) | Questions, ideas and design discussions |
 | [#kairos on the CNCF Slack](https://cloud-native.slack.com/archives/C0707M8UEU8) ([join](https://slack.cncf.io/)) | Chat with users and maintainers |
-| [#kairos-io on Matrix](https://matrix.to/#/#kairos-io:matrix.org) | Chat with users and maintainers |
-| [#kairos on Libera.Chat IRC](https://web.libera.chat/#kairos) | Chat with users and maintainers |
 | [Community meetings calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/kairos?view=week) | Planning meetings, office hours and other community meetings, open to everyone |
 | [Project Office Hours calendar](https://calendar.google.com/calendar/embed?src=c_6d65f26502a5a67c9570bb4c16b622e38d609430bce6ce7fc1d8064f2df09c11%40group.calendar.google.com&ctz=Europe%2FRome) | Google Calendar for the office hours, linked from the kairos-io/kairos README |
 | [kairos.io blog](https://kairos.io/blog/) | Release notes, announcements and articles |
@@ -305,9 +303,8 @@ These channels are private because they carry security reports, Code of Conduct 
 | Channel | Purpose | Who reads it |
 |---|---|---|
 | [GitHub private security advisories](https://github.com/kairos-io/kairos/security/advisories/new) | Vulnerability reports and the coordinated fix | Security Response Team |
-| members@kairos.io | Vulnerability reports from reporters without a GitHub account, and other private contact with the maintainers | Maintainers |
-| conduct@kairos.io | Code of Conduct reports | Code of Conduct contacts |
-| Direct messages to an Administrator on Matrix | Code of Conduct reports, as the [Code of Conduct](/CODE_OF_CONDUCT.md) allows | The Administrator who receives it |
+| members@kairos.io | Vulnerability reports from reporters without a GitHub account, Code of Conduct reports, and other private contact with the maintainers | Maintainers |
+| Direct messages to an Administrator on the CNCF Slack | Code of Conduct reports, as the [Code of Conduct](/CODE_OF_CONDUCT.md) allows | The Administrator who receives it |
 | cncf-kairos-maintainers@lists.cncf.io | Anyone can write to it, and only the maintainers read it. Private maintainer discussion, private votes, and contact with the CNCF | Maintainers |
 
 <!-- TODO(maintainers): add any other non-public channel (for example a private chat channel for maintainers) with its purpose. -->

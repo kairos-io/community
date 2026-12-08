@@ -13,8 +13,6 @@ Do not open a public issue or pull request for a security problem. Report it pri
 
 The supported versions and release cadence are in the [Kairos security policy](https://github.com/kairos-io/kairos/blob/master/SECURITY.md).
 
-<!-- TODO(maintainers): this file and kairos-io/kairos SECURITY.md named different email contacts (security@kairos.io here, members@kairos.io there). This draft uses members@kairos.io, the contact in kairos-io/kairos SECURITY.md and security-insights.yml. Confirm the address, and align provider-kubernetes SECURITY.md, which also names security@kairos.io. -->
-
 ## Security Response Team
 
 The Security Response Team is a [function team](/GOVERNANCE.md#function-teams). Its members are assigned, onboarded and removed as described there. For now the team is the Administrators.

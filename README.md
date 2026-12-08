@@ -57,7 +57,6 @@ Welcome to the Kairos community page! Here, you'll find all the necessary inform
 - 🥇 [Roadmap](https://github.com/orgs/kairos-io/projects/2)
 - :loudspeaker: [Planned releases](https://github.com/kairos-io/c3os/issues?q=is%3Aissue+is%3Aopen+label%3Arelease)
 - :date: [Office hours calendar](https://zoom-lfx.platform.linuxfoundation.org/meetings/kairos?view=week)
-- [Matrix](https://matrix.to/#/#kairos-io:matrix.org)
 - [Slack](https://slack.cncf.io/#kairos) (#kairos in the CNCF Slack workspace)
 - [Discussions](https://github.com/kairos-io/kairos/discussions)
 
