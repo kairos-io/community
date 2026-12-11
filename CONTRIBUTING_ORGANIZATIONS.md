@@ -7,12 +7,13 @@ As Kairos is a CNCF project, its development is driven by a diverse set of contr
 | Company Name  | GitHub Organization                              | Website                       |
 |---------------|--------------------------------------------------|-------------------------------|
 | Spectro Cloud | [@Spectrocloud](https://github.com/spectrocloud) | https://www.spectrocloud.com/ |
+| Mirantis      | [@Mirantis](https://github.com/Mirantis)         | https://www.mirantis.com/     |
 
 ## Joining As a Contributing Organization
 
 ### On the Road to Incubation
 
-Kairos is currently a **CNCF Sandbox Project**, meaning it is in the early stages of adoption but has strong potential to become a key technology in the cloud-native ecosystem. One of our key goals is to progress from **Sandbox to Incubation**, which requires demonstrating **diverse organizational backing** and a healthy contributor base. To achieve this, we need more than one contributing organization actively supporting the project. Your participation as a **contributing organization** would be instrumental in helping us reach this milestone and solidify Kairos as a leading cloud-native solution.
+Kairos is currently a **CNCF Sandbox Project**, meaning it is in the early stages of adoption but has strong potential to become a key technology in the cloud-native ecosystem. One of our key goals is to progress from **Sandbox to Incubation**, which requires demonstrating **diverse organizational backing** and a healthy contributor base. To achieve this, we need more than one contributing organization actively supporting the project, and we welcome more. Your participation as a **contributing organization** would be instrumental in helping us reach this milestone and solidify Kairos as a leading cloud-native solution.
 
 ### Roadmap
 
